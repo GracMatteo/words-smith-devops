@@ -1,5 +1,5 @@
 name: build-wordsmith
-on: [pull_request]
+on: [push]
 jobs:
   build-wordsmith:
     runs-on: ubuntu:lastest
